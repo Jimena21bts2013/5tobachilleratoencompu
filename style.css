@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    transition: 0.3s;
+}
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 100vh;
+}
+
+.form-section, .preview-section {
+    flex: 1;
+    padding: 30px;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.previewCV {
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 300px;
+}
+
+/* 🌙 Modo Oscuro */
+body.dark {
+    background: #0f172a;
+    color: white;
+}
+
+body.dark input,
+body.dark textarea {
+    background: #1e293b;
+    color: white;
+}
+
+body.dark .previewCV {
+    background: #1e293b;
+}
+
+/* ☀️ Modo Claro */
+body.light {
+    background: #f1f5f9;
+    color: black;
+}
+
+body.light input,
+body.light textarea {
+    background: white;
+    color: black;
+}
+
+body.light .previewCV {
+    background: white;
+}
+
+/* 📱 Responsive */
+@media(max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+    }
+}

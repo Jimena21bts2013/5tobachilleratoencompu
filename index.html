@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Curriculum Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+    <div class="wrapper">
+
+        <div class="form-section">
+            <h1>Generador de Curriculum</h1>
+
+            <button id="toggleMode">🌙 Cambiar Modo</button>
+
+            <form id="cvForm">
+
+                <input type="file" id="foto" accept="image/*">
+                <input type="text" id="nombre" placeholder="Nombre Completo" required>
+                <input type="email" id="correo" placeholder="Correo Electrónico" required>
+                <input type="text" id="telefono" placeholder="Teléfono" required>
+
+                <textarea id="perfil" placeholder="Perfil Profesional"></textarea>
+                <textarea id="educacion" placeholder="Educación"></textarea>
+                <textarea id="habilidades" placeholder="Habilidades"></textarea>
+
+
+                <button type="button" onclick="actualizarVista()">Vista Previa</button>
+                <button type="button" onclick="generarPDF()">Descargar PDF</button>
+
+            </form>
+        </div>
+
+        <div class="preview-section">
+            <h2>Vista Previa</h2>
+            <div id="previewCV" class="previewCV"></div>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
